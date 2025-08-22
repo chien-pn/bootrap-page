@@ -1,0 +1,27 @@
+.content-detail {
+    font-size: 1.7rem;
+    font-weight: 700;
+    white-space: pre-line;
+}
+/* 
+.content {
+    font-size: 1.5rem;
+    white-space: pre-line;
+} */
+
+.detail-body {
+    padding: 20px 10px 2rem 10px;
+    gap: 2rem;
+}
+
+.detail-content-bottom {
+    gap: 2rem;
+    margin-top: 10px;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.card-text.content {
+    font-size: 1.5rem;
+    white-space: pre-line;
+}

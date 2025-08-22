@@ -1,0 +1,37 @@
+.content-right {
+    min-width: 200px;
+    padding-left: 15px;
+    padding-right: 10px;
+}
+
+.content-type {
+    display: flex;
+    gap: 2rem;
+    align-items: flex-end;
+    margin-top: 3rem;
+}
+
+.button-view {
+    background-color: #00B0F0;
+    width: 120px;
+    height: 40px;
+    margin-bottom: 7px;
+}
+
+.button-view span {
+    font-size: 18px;
+    padding-top: 5px;
+}
+
+.button-view img {
+    width: 20px;
+    height: 20px;
+    margin-left: 5px;
+}
+
+.d-flex-view {
+    gap: 2rem;
+    margin-top: 10px;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}

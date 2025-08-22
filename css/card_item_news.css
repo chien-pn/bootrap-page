@@ -1,0 +1,143 @@
+.card-item-news {
+    display: flex;
+    flex-direction: row;
+    border: 1px solid #eee;
+    border-radius: 5px;
+    overflow: hidden;
+    transition: transform 0.2s;
+}
+
+.card {
+    position: relative;
+}
+
+.card-item {
+    padding: 5px;
+    width: 200px;
+}
+
+.card-item:hover {
+    transform: scale(1.02);
+}
+
+.card-item img {
+    width: 198px;
+    height: 126px;
+    /* margin-right: 8px; */
+    object-fit: cover;
+    border-radius: 7px;
+    margin-bottom: 7px;
+}
+
+.card-item .card-title {
+    font-size: 1.2em;
+    font-weight: bold;
+    text-align: left;
+    /* margin: 10px 0; */
+}
+
+.card-item .card-body {
+    padding: 5px;
+
+}
+
+.card-item .card-body span {
+    font-size: 1.2em;
+    font-weight: bold;
+    text-align: left;
+    padding-bottom: 5px;
+}
+
+h6.card-title {
+    margin: 0;
+    margin-bottom: 10px;
+    line-height: 1.2;
+}
+
+.col-md-4 {
+    display: flex;
+    flex-direction: column;
+    padding: 25px 20px 20px 20px;
+    gap: 20px;
+    background-color: white;
+    /* width: 25%;
+    margin: auto; */
+
+}
+
+
+.card-row {
+    border: none;
+    display: flex;
+    align-items: start;
+    gap: 10px;
+    width: 400px;
+    padding-top: 20px;
+    border-top: 1px solid #6b5d5d75;
+}
+
+.card-row img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.card-row .title {
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.3;
+}
+
+.card-row .time-ago {
+    font-size: 10px;
+    font-weight: 500;
+    line-height: 1.3;
+}
+
+.card-row .logo {
+    height: 16px;
+    margin-top: 4px;
+}
+
+
+.card-new {
+    position: relative;
+    /* overflow: hidden; */
+}
+
+.card-text-overlay {
+    position: absolute;
+    bottom: 0px;
+    left: 0;
+    width: 100%;
+    padding: 10px 10px 10px;
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    border-bottom-left-radius: 4px;
+    border-bottom-right-radius: 4px;
+}
+
+.header-bottom-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 1.4rem;
+    /* position: absolute;
+    bottom: 10px;
+    left: 1.25rem;
+    right: 1.25rem; */
+}
+
+.header-bottom-card .logo {
+    width: 45px;
+    height: 30px;
+    object-fit: contain;
+    margin-right: 8px;
+}
+
+.header-bottom-card .logo[src=""] {
+    display: none;
+}
